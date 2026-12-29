@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="refresh" content="0; url=https://이동할주소.com" />
+    <title>이동 중...</title>
+    <script>
+      location.replace("https://이동할주소.com");
+    </script>
+  </head>
+  <body>
+    <a href="https://sweet-dialog-implemented-waterproof.trycloudflare.com/view/acbcae04-fb64-4f6e-a730-09f386f4edf2/">바로 이동하기</a>
+  </body>
+</html>
